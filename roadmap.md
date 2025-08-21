@@ -15,14 +15,15 @@
 - [🟢] [kipuka][]
 - [❔] additional global hardening for node and the browser (think: lockdown-more or sesaw) - could go into core
 - [🟢] [@lavamoat/vog][] - unified logging system for CLI tools
-- [🆕] LavaMoat REPL 🤣
+- [❔] LavaMoat REPL 🤣
 
 ## Project-Specific
 
 ### [@lavamoat/node][]
 
 - [🟢] dogfooding (run webpack with [@lavamoat/webpack][] and generate a working app)
-- [❔] worker thread & subprocess support
+- [🆕] use node permissions (depends on settings file)
+- [❔] worker thread & subprocess support (depends on permissions)
 - [⚪] Online exception/error reference
 - [⚪] End-user documentation
 - [🆕] Better progress reporting (see [@endo/compartment-mapper](#endocompartment-mapper))
@@ -62,6 +63,8 @@
   - eventually: performance budget
 
 ### Policy
+
+- [🆕] introduce settings file to replace (and contain) policy-overrides
 
 #### Policy Tooling
 
