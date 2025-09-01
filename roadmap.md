@@ -65,6 +65,7 @@
 ### Policy
 
 - [🆕] introduce settings file to replace (and contain) policy-overrides
+- [🆕] produce a policy diagnostics file containing all warnings about compatibility, canonical names that got omitted because they had no permissions, etc. JSON format so we can read it with policy tools later, stable-stringified so it is helpful for humans looking at diffs.
 
 #### Policy Tooling
 
