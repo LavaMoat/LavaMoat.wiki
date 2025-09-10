@@ -28,8 +28,7 @@
 - [⚪] End-user documentation
 - [🆕] Better progress reporting (see [@endo/compartment-mapper](#endocompartment-mapper))
 - [❔] Tree-shaking policy
-- [🟢] Wide-ranging ecosystem integration test
-     Only exploratory work done thus far; needs some design work staved off a nightmare
+- [🟢] Wide-ranging ecosystem integration test (only exploratory work done thus far; needs some design work to stave off a nightmare)
 - [⚪] Support for child processes and/or worker threads 
 
 ### [@lavamoat/webpack][]
