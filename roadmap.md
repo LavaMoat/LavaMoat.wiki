@@ -30,6 +30,7 @@
 - [❔] Tree-shaking policy
 - [🟢] Wide-ranging ecosystem integration tests
   - Only exploratory work done thus far; needs some design work staved off a nightmare
+- [⚪] Support for child processes and/or worker threads 
 
 ### [@lavamoat/webpack][]
 
