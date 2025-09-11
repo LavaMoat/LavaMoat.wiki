@@ -7,6 +7,8 @@ On Weds, Aug 27, @naugtur and @boneskull had a brainstorming session about what 
   "node-permissions":{
 
   },
+  "shims": []
+
   "exports hardening "
   "policy-override": {
     "hints/include":{"maybe":"here?"},
@@ -16,8 +18,11 @@ On Weds, Aug 27, @naugtur and @boneskull had a brainstorming session about what 
       "canonical>name@3.14": "",
       "canonical>longer>name#anyinfowewant": "",
       "canonical>name": {
+        "capabilities": [],
+        "extra info on the package here": {stuff}
         "some sort of exports hardening opt-out": "true or string",
-        "globals":{},
+        "globals":{
+         },
         "packages":{},
         "builtin":{}
       }
