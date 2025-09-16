@@ -45,6 +45,7 @@
 - [❔] pin to a checksum of the install script
 - [⚪] Drop Node.js v16 support
 - [🆕] Detect pnpm and mention that pnpm has a built-in allow-scripts feature
+  - check whether it falls for bypasses we prevent
 
 ### [lavamoat-core][]
 
