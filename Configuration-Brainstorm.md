@@ -7,7 +7,12 @@ On Weds, Aug 27, @naugtur and @boneskull had a brainstorming session about what 
   "node-permissions":{
 
   },
-  "shims": []
+  "shims": [],
+
+  "scuttling": {
+    enable: true,
+    exceptions: []
+  },
 
   "exports hardening "
   "policy-override": {
