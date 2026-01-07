@@ -1,14 +1,22 @@
 # LavaMoat Roadmap
 
+
 | Status | Meaning                         |
 | ------ | ------------------------------- |
 | 🆕     | new idea, under consideration   |
 | ⚪     | intended, but no work           |
 | 🟡     | starting next                   |
 | 🟢     | work started                    |
+| 🧪     | shipping experimental           |
 | 🚀     | shipped                         |
 | 🔴     | stalled/blocked                 |
 | ❔     | not sure if possible/reasonable |
+
+## High level priorities
+
+- Achieve stability and ecosystem compatibility with `@lavamoat/node`
+- Performance benchmarking
+- Policy visualization and review tools
 
 ## New Tools
 
@@ -23,19 +31,18 @@
 
 - [🟢] dogfooding (run webpack with [@lavamoat/webpack][] and generate a working app)
 - [🆕] use node permissions (depends on settings file)
-- [❔] worker thread & subprocess support (depends on permissions)
 - [⚪] Online exception/error reference
 - [⚪] End-user documentation
 - [🆕] Better progress reporting (see [@endo/compartment-mapper](#endocompartment-mapper))
 - [❔] Tree-shaking policy
 - [🟢] Wide-ranging ecosystem integration test (only exploratory work done thus far; needs some design work to stave off a nightmare)
-- [⚪] Support for child processes and/or worker threads 
+- [⚪] Support for child processes and/or worker threads (depends on permissions)
 - [⚪] Support for type-stripping
 
 ### [@lavamoat/webpack][]
 
 - [⚪] refactor how scuttling and snow are integrated, allow for other global repairs/shims along with scuttling to happen at the same time.
-- [🆕] support for vetted shims
+- [🧪] support for vetted shims
 - [🆕] grow the number of repairs for browser compatibility and security
   - all postmessage infrastructure repairs
 
@@ -43,9 +50,9 @@
 
 - [🆕] pin version numbers and disallow updated scripts by default
 - [❔] pin to a checksum of the install script
-- [⚪] Drop Node.js v16 support
-- [🆕] Detect pnpm and mention that pnpm has a built-in allow-scripts feature
-  - check whether it falls for bypasses we prevent
+- [🚀] Drop Node.js v16 support
+- [⚪] Detect pnpm and mention that pnpm has a built-in allow-scripts feature
+  -[done] check whether it falls for bypasses we prevent
 
 ### [lavamoat-core][]
 
@@ -60,7 +67,7 @@
 
 ### Performance
 
-- [⚪] add performance benchmarks to show impact of hardening and lavamoat
+- [🟢] add performance benchmarks to show impact of hardening and lavamoat
   - track benchmarks over time
   - eventually: performance budget
 
