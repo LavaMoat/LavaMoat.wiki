@@ -22,7 +22,7 @@
 
 - [🟢] [kipuka][]
 - [❔] additional global hardening for node and the browser (think: lockdown-more or sesaw) - could go into core
-- [🟢] [@lavamoat/vog][] - unified logging system for CLI tools
+- [🚀] [@lavamoat/vog][] - unified logging system for CLI tools
 - [❔] LavaMoat REPL 🤣
 
 ## Project-Specific
