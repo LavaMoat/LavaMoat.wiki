@@ -36,3 +36,59 @@ On Weds, Aug 27, @naugtur and @boneskull had a brainstorming session about what 
   }
 }
 ```
+
+
+
+### custom capabilities
+
+```js
+
+
+// too much preconfiguraation for basic ones
+{
+  "capabilities": {
+    "ownName1": ['@lavamoat/powers/reasonable-process', {opions}]
+  },
+  "resources": {
+    "some>package": {
+      "globals": {
+        "process": ["ownName1"]
+      }
+    }
+  }
+}
+
+// too much guessing
+{
+  "capabilities": [
+    "@lavamoat/powers"
+  ],
+  "resources": {
+    "some>package": {
+      "globals": {
+        "process": ["reasonable-process"]
+      }
+    }
+  }
+}
+
+// not clearly linked
+{
+  // globally defined capability overrides
+  "capabilities": {
+        "process": ["'@lavamoat/powers/reasonable-process'", options1]
+      },
+  "resources": {
+    "some>package": {
+      // local overrides can be more specific
+      "capabilities": {
+         "process": ["'@lavamoat/powers/reasonable-process'", options1]
+      },
+      "globals": {
+        "process": true // still needed, but offers the customized capability
+      }
+    }
+  }
+}
+  
+```
