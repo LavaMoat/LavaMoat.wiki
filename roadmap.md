@@ -50,13 +50,14 @@
 
 - [🆕] pin version numbers and disallow updated scripts by default
 - [❔] pin to a checksum of the install script
-- [🚀] Drop Node.js v16 support
+- [🚀] Drop Node.js v16 v18 support
 - [⚪] Detect pnpm and mention that pnpm has a built-in allow-scripts feature
   -[done] check whether it falls for bypasses we prevent
 
 ### [lavamoat-core][]
 
-- [🟢] independent storage for writables to decouple from root compartment global
+- [🟢] independent storage for writables to decouple from root compartment global (on hold because compatibility is harder with it)
+- [🟡] global symbol support
 
 ### [@lavamoat/aa][]
 
@@ -103,7 +104,7 @@
 ### Other
 
 - [🟢] Extract common types into package
-- [⚪] Upgrade ESLint to v9.x
+- [🚀] Upgrade ESLint to v10.x
 - [🆕] Migrate from AVA to `node:test`
 
 ## External
