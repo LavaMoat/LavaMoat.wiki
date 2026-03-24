@@ -90,5 +90,29 @@ On Weds, Aug 27, @naugtur and @boneskull had a brainstorming session about what 
     }
   }
 }
+
+// install explicitly, use mostly transparently
+// need to know what's available from docs
+// could point to a custom one only and compose everything else in there
+{
+  "capabilities": [
+    "@lavamoat/powers/reasonable-process",
+    "@lavamoat/powers/defineProperty-global",
+    "./customcaps/mycapability.js"
+  ],
+  "resources": {
+    "some>package": {
+      "globals": {
+        "customthing": true,
+        "process": true
+      }
+    },
+    "other>package": {
+      "globals": {
+        "process": ['reasonable-process options', 'go here']
+      }
+    }
+  }
+}
   
 ```
