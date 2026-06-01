@@ -21,6 +21,7 @@
 ## New Tools
 
 - [🟢] [kipuka][]
+- [🟡] project config hardening tool
 - [❔] additional global hardening for node and the browser (think: lockdown-more or sesaw) - could go into core
 - [🚀] [@lavamoat/vog][] - unified logging system for CLI tools
 - [❔] LavaMoat REPL 🤣
@@ -48,11 +49,9 @@
 
 ### [@lavamoat/allow-scripts][]
 
-- [🆕] pin version numbers and disallow updated scripts by default
-- [❔] pin to a checksum of the install script
+- [🚀] pin version numbers and disallow updated scripts by default
 - [🚀] Drop Node.js v16 v18 support
-- [⚪] Detect pnpm and mention that pnpm has a built-in allow-scripts feature
-  -[done] check whether it falls for bypasses we prevent
+- [🆕] DEPRECATE in favor of a tool that configures the repository to best leverage built-in script allowlisting from package namagers
 
 ### [lavamoat-core][]
 
