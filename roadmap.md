@@ -15,18 +15,27 @@
 ## High level priorities
 
 - Achieve stability and ecosystem compatibility with `@lavamoat/node`
+- Leverage the ecosystem progress and turn it into onramp for stronger tools with `@lavamoat/harden`
 - Performance benchmarking
 - Policy visualization and review tools
 
 ## New Tools
 
-- [🟢] [kipuka][]
-- [🟡] project config hardening tool
+- [🧪] [kipuka][]
+- [🟢] project config hardening tool `@lavamoat/harden`
 - [❔] additional global hardening for node and the browser (think: lockdown-more or sesaw) - could go into core
 - [🚀] [@lavamoat/vog][] - unified logging system for CLI tools
-- [❔] LavaMoat REPL 🤣
+- [❔] policy diff visualizer
 
 ## Project-Specific
+
+### [@lavamoat/harden][]
+
+ - [🧪] basic hardening config for 3 major pkgmgrs
+ - [🧪] wizard mode with questions
+ - [🟢] script run config with node permissions
+ - [🟢] extending node.js permissions model
+ - [⚪] upstream improvements to node.js prmissions model
 
 ### [@lavamoat/node][]
 
@@ -36,7 +45,7 @@
 - [⚪] End-user documentation
 - [🆕] Better progress reporting (see [@endo/compartment-mapper](#endocompartment-mapper))
 - [❔] Tree-shaking policy
-- [🟢] Wide-ranging ecosystem integration test (only exploratory work done thus far; needs some design work to stave off a nightmare)
+- [🟢] Wide-ranging ecosystem integration test (only exploratory work done thus far; needs some design work)
 - [⚪] Support for child processes and/or worker threads (depends on permissions)
 - [⚪] Support for type-stripping
 
@@ -51,7 +60,7 @@
 
 - [🚀] pin version numbers and disallow updated scripts by default
 - [🚀] Drop Node.js v16 v18 support
-- [🆕] DEPRECATE in favor of a tool that configures the repository to best leverage built-in script allowlisting from package namagers
+- [🟡] DEPRECATE in favor of a tool that configures the repository to best leverage built-in script allowlisting from package namagers
 
 ### [lavamoat-core][]
 
@@ -91,7 +100,7 @@
 
 - [⚪] config instead of just policy-override (read: actual config files)
 - [🆕] hardening exports (with opt-out per package)
-- [🆕] custom capabilities definition and endowment
+- [🟢] custom capabilities definition and endowment
 - [🆕] top level settings
   - platform hardening settings
     - node.js permissions
@@ -117,6 +126,7 @@
 [@lavamoat/node]: https://github.com/lavamoat/lavamoat/tree/main/packages/node
 [@lavamoat/webpack]: https://github.com/lavamoat/lavamoat/tree/main/packages/webpack
 [@lavamoat/allow-scripts]: https://github.com/lavamoat/lavamoat/tree/main/packages/allow-scripts
+[@lavamoat/harden]: https://github.com/lavamoat/lavamoat/tree/main/packages/harden
 [@lavamoat/aa]: https://github.com/lavamoat/lavamoat/tree/main/packages/aa
 [lavamoat-core]: https://github.com/lavamoat/lavamoat/tree/main/packages/core
 [ses]: https://github.com/endojs/endo/tree/master/packages/ses
