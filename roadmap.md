@@ -22,7 +22,7 @@
 ## New Tools
 
 - [🧪] [kipuka][]
-- [🟢] project config hardening tool `@lavamoat/harden`
+- [🚀] project config hardening tool `@lavamoat/harden`
 - [❔] additional global hardening for node and the browser (think: lockdown-more or sesaw) - could go into core
 - [🚀] [@lavamoat/vog][] - unified logging system for CLI tools
 - [❔] policy diff visualizer
@@ -31,9 +31,9 @@
 
 ### [@lavamoat/harden][]
 
- - [🧪] basic hardening config for 3 major pkgmgrs
- - [🧪] wizard mode with questions
- - [🟢] script run config with node permissions
+ - [🚀] basic hardening config for 3 major pkgmgrs
+ - [🚀] wizard mode with questions
+ - [🚀] script run config with node permissions
  - [🟢] extending node.js permissions model
  - [⚪] upstream improvements to node.js prmissions model
 
